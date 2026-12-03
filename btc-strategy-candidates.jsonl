@@ -77,3 +77,4 @@
 {"ts":"2026-11-30T08:15:20.275Z","result":"ERROR","reason":"proxy blocks www.deribit.com 403"}
 {"ts":"2026-12-01T06:10:28Z","result":"ERROR","reason":"Deribit domain not allowed in network"}
 {"ts":"2026-12-03T04:38:02.235Z","result":"ERROR","reason":"Deribit API blocked by proxy (403)"}
+{"ts":"2026-12-03T06:10:31Z","result":"ERROR","reason":"Deribit API network access denied in cloud session"}
