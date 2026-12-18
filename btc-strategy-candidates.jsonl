@@ -92,3 +92,4 @@
 {"ts":"2026-12-14T08:14:41.475Z","result":"ERROR","reason":"Deribit API network unreachable"}
 {"ts":"2026-12-15T04:33:03.010Z","result":"ERROR","reason":"Deribit API not accessible (network policy)"}
 {"ts":"2026-12-17T08:09:40.256Z","result":"ERROR","reason":"Deribit API unreachable"}
+{"ts":"2026-12-18T08:09:43.002Z","result":"ERROR","reason":"Deribit API network access denied"}
