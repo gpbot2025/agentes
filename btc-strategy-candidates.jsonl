@@ -100,3 +100,4 @@
 {"ts":"2026-12-23T06:10:13.385Z","result":"ERROR","reason":"Deribit API not accessible from cloud session network"}
 {"ts":"2026-12-23T08:09:42.651Z","result":"ERROR","reason":"Deribit API network access denied"}
 {"ts":"2026-12-24T08:09:34.960Z","result":"ERROR","reason":"Deribit API not in allowed domains"}
+{"ts":"2026-12-25T06:10:21.675Z","result":"ERROR","reason":"Deribit API ENOTFOUND"}
